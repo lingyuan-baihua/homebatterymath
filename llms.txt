@@ -1,0 +1,56 @@
+# HomeBatteryMath
+
+> HomeBatteryMath.com is a free, ad-supported English-language toolkit for home energy economics: battery sizing, solar-plus-storage ROI, backup power comparison, NEM 3.0 arbitrage, and heat-pump vs furnace costs. All calculators run client-side with transparent methodology; every published number cites its source and date. Pure static site — no login, no paywall.
+
+## Tools
+
+- [Battery ROI Calculator](https://homebatterymath.com/battery-roi-calculator/): Payback period, lifetime savings and ROI for a home battery from your usage, rates and battery price.
+- [Solar + Battery Savings](https://homebatterymath.com/solar-battery-savings/): Estimates savings of adding a battery to an existing or new solar system, including self-consumption and arbitrage assumptions.
+- [Backup Power Comparison](https://homebatterymath.com/backup-power-comparison/): Side-by-side cost comparison of home battery, standby generator and portable power station for outage coverage.
+- [Battery Size Calculator](https://homebatterymath.com/battery-size-calculator/): Sizes a battery in kWh from 12 months of usage, critical loads and target outage hours.
+- [Heat Pump vs Furnace](https://homebatterymath.com/heat-pump-vs-furnace/): Compares annual operating cost of a heat pump and a gas furnace for your climate and rates.
+- [NEM 3.0 Arbitrage Calculator](https://homebatterymath.com/nem3-arbitrage-calculator/): Models California NEM 3.0 battery arbitrage value from time-of-use rates and solar production.
+- [Purchase Checklist](https://homebatterymath.com/checklist/): Interactive pre-purchase checklist for home battery buying (permits, quotes, contract, PTO).
+
+## Guides
+
+- [Battery Tax Credit 2026](https://homebatterymath.com/guides/home-battery-tax-credit-2026/): Federal clean-energy credit rules for residential batteries placed in service in 2026, with state/utility layering.
+- [State Battery Incentives 2026](https://homebatterymath.com/guides/state-battery-incentives-2026/): State-by-state battery incentives, rebates and tax credits with sources.
+- [Is a Home Battery Worth It?](https://homebatterymath.com/guides/is-a-home-battery-worth-it/): When the economics work and when they don't.
+- [Home Battery Costs 2026](https://homebatterymath.com/guides/home-battery-cost-2026/): Installed cost ranges for residential battery systems.
+- [Generator vs Battery vs Portable Power](https://homebatterymath.com/guides/generator-vs-battery-vs-portable-power/): Which backup power option fits which outage profile.
+- [Whole-House Generator Cost 2026](https://homebatterymath.com/guides/whole-house-generator-cost-2026/): Installed and running costs of standby generators.
+- [Battery Outage Runtime](https://homebatterymath.com/guides/how-long-does-a-home-battery-last/): How long a home battery runs common loads, with math.
+- [Solar + Battery vs Solar Alone](https://homebatterymath.com/guides/solar-battery-vs-solar-alone/): Incremental value of adding storage to solar.
+- [NEM 3.0 Battery Savings 2026](https://homebatterymath.com/guides/nem-3-battery-savings-2026/): How NEM 3.0 changed California battery economics.
+- [What Size Home Battery?](https://homebatterymath.com/guides/what-size-home-battery/): Sizing methodology from usage and critical loads.
+- [Usable vs Nameplate kWh](https://homebatterymath.com/guides/usable-vs-nameplate-battery-kwh/): Why the sticker kWh overstates delivered energy.
+- [Heat Pump vs Furnace Cost 2026](https://homebatterymath.com/guides/heat-pump-vs-furnace-cost-2026/): Operating cost comparison by climate zone.
+- [Heat Pump Rebates 2026](https://homebatterymath.com/guides/heat-pump-rebates-2026/): Federal and state heat-pump incentives for 2026.
+- [How to Vet a Home Battery Installer](https://homebatterymath.com/guides/how-to-vet-a-home-battery-installer/): License, insurance and complaint-history checks before signing.
+- [Home Battery Contract Checklist](https://homebatterymath.com/guides/home-battery-contract-checklist/): Price locks, payment milestones and warranty terms to require in writing.
+- [Battery Permit, Interconnection and PTO](https://homebatterymath.com/guides/battery-permit-interconnection-pto/): Permit → install → inspection → interconnection → Permission to Operate sequence.
+- [Questions to Ask a Battery Installer](https://homebatterymath.com/guides/questions-to-ask-battery-installer/): Fifteen questions that expose undersized batteries and vague warranties.
+- [Home Battery Buying Process](https://homebatterymath.com/guides/home-battery-buying-process/): End-to-end buying journey mapped to checklist steps.
+
+## State pages
+
+- [California](https://homebatterymath.com/states/california/): Costs, incentives, NEM 3.0 and TOU context for California.
+- [Iowa](https://homebatterymath.com/states/iowa/): Costs and incentives for Iowa.
+- [Illinois](https://homebatterymath.com/states/illinois/): Costs and incentives for Illinois.
+- [New York](https://homebatterymath.com/states/new-york/): Costs and incentives for New York.
+- [Virginia](https://homebatterymath.com/states/virginia/): Costs and incentives for Virginia.
+- [Oregon](https://homebatterymath.com/states/oregon/): Costs and incentives for Oregon.
+- [North Carolina](https://homebatterymath.com/states/north-carolina/): Costs and incentives for North Carolina.
+
+## Methodology and data
+
+- Calculators are client-side only; formulas are documented in each page's Methodology section.
+- Prices, rates and incentives cite source URLs and a checked-on date; values are not estimated without a source.
+- Data maintenance cadence and sources: see MAINTENANCE.md in the site's source repository.
+- Currency conversion uses published FX rates; local rates are never converted across currencies.
+
+## Optional
+
+- [Sitemap](https://homebatterymath.com/sitemap-index.xml): Full URL list.
+- [Robots](https://homebatterymath.com/robots.txt): Crawl policy; AI crawlers are allowed.

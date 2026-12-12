@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What to Do With Excess Solar When Your Battery Is Full | HomeBatteryMath</title><meta name="description" content="Battery full by noon while peak solar goes unused? Capture it with load shifting, thermal storage, EV charging — and when more batteries actually pay off."><link rel="canonical" href="https://homebatterymath.com/guides/excess-solar-what-to-do/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="HomeBatteryMath"><meta property="og:title" content="What to Do With Excess Solar When Your Battery Is Full | HomeBatteryMath"><meta property="og:description" content="Battery full by noon while peak solar goes unused? Capture it with load shifting, thermal storage, EV charging — and when more batteries actually pay off."><meta property="og:type" content="website"><meta property="og:url" content="https://homebatterymath.com/guides/excess-solar-what-to-do/"><meta name="twitter:card" content="summary"><link rel="alternate" hreflang="en" href="https://homebatterymath.com/guides/excess-solar-what-to-do/"><link rel="alternate" hreflang="x-default" href="https://homebatterymath.com/guides/excess-solar-what-to-do/"><script async src="https://www.googletagmanager.com/gtag/js?id=G-RTEY82DWZN"></script><script>(function(){const gaId = "G-RTEY82DWZN";
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // Checklist share links use ?s=; strip it before GA4's automatic page_view and
+      // stash it for the island to decode. page_location alone is not enough because
+      // gtag sends its first page_view with the document URL before applying options.
+      try {
+        var u = new URL(window.location.href);
+        if (u.searchParams.has('s')) {
+          window.__hbmShare = u.searchParams.get('s');
+          u.searchParams.delete('s');
+          window.history.replaceState({}, '', u.toString());
+        }
+      } catch (e) {}
+      gtag('config', gaId);
+    })();</script><link rel="stylesheet" href="/_astro/Base.axTh3k3I.css"><style>.garrul-comments[data-astro-cid-nuen6n26]{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.5rem}.garrul-comments[data-astro-cid-nuen6n26] h2[data-astro-cid-nuen6n26]{color:var(--ink);margin-bottom:1rem;font-size:1.25rem}.garrul-comments[data-astro-cid-nuen6n26] #garrul[data-astro-cid-nuen6n26]{--garrul-font:-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "Noto Sans SC", "Noto Sans JP", sans-serif;--garrul-fg:var(--ink);--garrul-muted:var(--muted);--garrul-border:var(--line);--garrul-radius:10px;--garrul-accent:var(--accent);--garrul-accent-hover:var(--accent-dark);--garrul-link:var(--accent-dark);--garrul-error:var(--red);--garrul-notice:var(--blue);--garrul-badge-bg:var(--accent-soft);--garrul-badge-fg:var(--accent-dark);--garrul-surface:#f8fafc;--garrul-hover:#f1f5f9;--garrul-skel:var(--line);--garrul-shadow:var(--shadow);--garrul-bg:transparent}
+</style></head> <body> <header class="site-header"> <div class="wrap nav"> <a class="logo" href="/" aria-label="HomeBatteryMath"><span class="bolt"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span><span class="logo-text">HomeBatteryMath</span></a> <nav class="links"> <a href="/checklist/" data-ev="checklist_cta_clicked" data-placement="nav">Checklist</a> <a href="/#tools">Tools</a> <a href="/guides/">Guides</a> <a href="/#about">About</a> </nav> <div class="right"> <select class="hdr-select" id="langSel" aria-label="Language"> <option value="en">English</option> <option value="zh" disabled>中文 (soon)</option><option value="de" disabled>Deutsch (soon)</option><option value="fr" disabled>Français (soon)</option><option value="es" disabled>Español (soon)</option><option value="ja" disabled>日本語 (soon)</option> </select> <select class="hdr-select" id="currencySel" aria-label="Currency"> <option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="CNY">¥ CNY</option><option value="JPY">¥ JPY</option><option value="GBP">£ GBP</option><option value="AUD">A$ AUD</option> </select> </div> </div> </header>  <main class="wrap"> <article class="article"> <span class="eyebrow"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> Guide · Updated November 2026</span> <h1>What to Do When You Have Excess Solar and Your Battery Is Full</h1> <p class="sub">Battery full by noon while peak solar goes unused? Capture it with load shifting, thermal storage, EV charging — and when more batteries actually pay off.</p> <div class="meta"> <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 8 min read</span> <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> Updated November 2026</span> <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Sources linked at the bottom</span> </div>  <p>
+Your battery is full by 11am. Your panels could keep producing for another 5–6 hours, but you are
+    not home and you cannot export. A 16kW system pulling only 1.5–3kW of daytime load is leaving
+    40–60 kWh on the table every sunny day. At 25¢/kWh — a typical rate in solar-heavy states —
+    that is <strong>$10–15 per day</strong> in
+    electricity you could have generated but did not.
+</p> <div class="callout"> <b>Bottom line</b>
+When your battery is full, the inverter either throttles the panels (if you cannot export) or
+    sells your surplus at 5–8¢/kWh (under NEM 3.0). Either way, the fix is the same: use the power
+    where you make it. Start with free strategies (load shifting, thermal storage), add EV charging
+    if you drive electric, automate it with a $150–400 monitor, and only add batteries if your
+    nighttime usage justifies the cost.
+</div> <h2>Why this happens: curtailment — and why exporting barely helps</h2> <p>
+First, understand what is actually going on. If your system has no export path — a zero-export
+    setting, an interconnection that caps export, or no feed-in tariff at all — the energy is not
+    being generated and dumped. It is being <strong>curtailed</strong>. Your inverter sees a full
+    battery and nowhere to send power, so it throttles production to match your 2kW load. The panels
+<em>could</em> produce 12kW, but the inverter will not let them. You are losing
+<em>potential</em> production, not dumping generated energy. Curtailment only applies when
+    there is genuinely nowhere for the power to go — if your production is down while your battery
+    has room and exports are allowed, that is a fault, not curtailment. See
+<a href="/guides/solar-production-drop/">why did my solar production drop</a> for the
+    diagnosis.
+</p> <p>
+If you can export, the problem just changes shape. California's
+<a href="/guides/nem-3-battery-savings-2026/">NEM 3.0</a> cut export compensation from around
+    30¢/kWh down to 5–8¢/kWh — every kWh you sell at noon earns pennies, while the same kWh used at
+    home is worth your full retail rate. Other states are heading the same way. Whether you are
+    curtailed or selling cheap, the answer is the same: <strong>self-consumption</strong>. Confirm
+    what your plan actually pays for exports with
+<a href="/checklist/#item-1.4">checklist step 1.4 (rate plan and net metering)</a>.
+</p> <h2>1. Load shifting (free, do this first)</h2> <p>
+The cheapest fix is to move heavy electricity use into the 11am–5pm window. Every kWh you
+    consume during peak solar is a kWh your inverter gets to actually produce.
+</p> <table class="data-table"> <thead> <tr> <th>Appliance</th> <th>Energy per use</th> <th>Notes</th> </tr> </thead> <tbody> <tr> <td>Clothes dryer</td> <td>2.5–4.0 kWh per load</td> <td>Single biggest shiftable load — run before work</td> </tr> <tr> <td>Washing machine</td> <td>0.5–1.0 kWh per load</td> <td>More if you use hot water</td> </tr> <tr> <td>Dishwasher</td> <td>1.0–1.8 kWh per cycle</td> <td>Run at noon, not after dinner</td> </tr> <tr> <td>Pool pump (1.5 HP)</td> <td>1.1–1.7 kW × 6 hrs = 7–10 kWh/day</td> <td>Set timer to 11am–5pm — biggest load in a pool home</td> </tr> </tbody> </table> <p>
+If your excess potential is 50 kWh/day and your dryer, dishwasher, and laundry add up to 5–8 kWh,
+    you have absorbed 10–16% of the excess for free. Not enough on its own, but it is the first
+    thing to do because it costs nothing. To see how your own usage breaks down, start with
+<a href="/checklist/#item-1.1">checklist step 1.1 (find your average use)</a>.
+</p> <h2>2. Thermal storage (free to $250)</h2> <p>
+Your water heater and your house itself can store energy as heat. This is the most underused
+    trick for excess solar.
+</p> <h3>Water heater as a thermal battery</h3> <p>
+A standard 50-gallon electric water heater has a 4500W element. Physics sets the ceiling:
+    raising the whole tank from 120°F to 140°F stores only about <strong>2.4 kWh</strong> — 50
+    gallons of water can only hold so much heat per degree. The bigger win is the daily cycle:
+    after morning showers and laundry draw the tank down, midday solar refills that heat and absorbs
+    roughly <strong>5–8 kWh across the day</strong>. You are using the tank as a thermal battery for
+    free — no new hardware, just a timer or a setpoint adjustment.
+</p> <p>
+Safety note: water above 120°F scalds within seconds. If you raise the setpoint toward 140°F
+    (which also helps prevent bacterial growth in the tank), install a thermostatic mixing valve so
+    the tap water stays safe for children and elderly household members.
+</p> <p>
+If you have a heat pump water heater (HPWH), the principle is the same, but the power draw is
+    much lower (around 500W) and it runs longer. Still worth scheduling for midday, but it will not
+    absorb as much excess at once.
+</p> <h3>Pre-cooling or pre-heating the house</h3> <p>
+In summer: set your thermostat to 68°F from 11am–3pm, then let it drift back to 74°F at 5pm.
+    On a hot day the AC runs through much of that window — at 3–5 kW it can absorb
+<strong>12–20 kWh</strong> — and the thermal mass of your walls, floors, and furniture holds
+    the cool. When you get home at 6pm, the house is already comfortable and the AC barely runs
+    until sunset.
+</p> <p>
+In winter: reverse it. Heat to 75°F during the day, let it drift to 68°F overnight.
+</p> <p>
+A smart thermostat (Nest, Ecobee — $100–250) automates this on a schedule. Set it once and
+    forget it. Combined, thermal storage can absorb <strong>15–25 kWh/day</strong> — roughly a
+    third to a half of a 50 kWh daily excess.
+</p> <h2>3. EV charging (if you drive electric)</h2> <p>
+A Level 2 charger draws 7–11 kW (240V, 32–48A). A 16kW system with 10kW of excess during peak
+    hours is a near-perfect match. Six hours of midday charging at 7kW gives you
+<strong>42 kWh</strong> — roughly 150–250 miles of range, every sunny day, essentially free.
+</p> <p>
+The key is scheduling. Most EVs and chargers let you set a charge window. Set it to 11am–5pm.
+    If you are not home during the day, charge on weekends or use a charger with "solar surplus"
+    mode — the Emporia EV Charger paired with their Vue energy monitor will only pull excess solar
+    and auto-throttle when clouds roll through. Tesla's Wall Connector also supports scheduled
+    charging.
+</p> <p>
+If you do not have an EV yet but are considering one, a solar setup this big is one of the
+    strongest financial arguments for going electric. Your panels can fuel your car for free during
+    the day. To model the economics of solar-plus-battery for your situation, use the
+<a href="/solar-battery-savings/">solar + battery savings calculator</a>.
+</p> <h2>4. Smart automation ($150–4,500)</h2> <p>
+If manually shifting loads sounds like a pain, here are the options for automating it.
+</p> <table class="data-table"> <thead> <tr> <th>Solution</th> <th>Cost</th> <th>What it does</th> </tr> </thead> <tbody> <tr> <td>Smart plugs</td> <td>$15–40 each</td> <td>Timer-based — does not respond to actual solar production</td> </tr> <tr> <td>Emporia Vue + smart plugs</td> <td>$150–400</td> <td>Real-time solar monitoring; auto-activates devices on excess solar, throttles when production drops</td> </tr> <tr> <td>Home Assistant (DIY)</td> <td>Free–$200</td> <td>Open source, fully custom automations; requires technical setup</td> </tr> <tr> <td>SPAN panel</td> <td>$3,500–4,500</td> <td>Replaces main panel, 32-circuit monitoring and control, routes excess automatically by priority</td> </tr> </tbody> </table> <p>
+Does the automation pay for itself? If your excess is worth $10–15/day and you capture 60–70%
+    of it, that is $6–10/day in savings. A $400 Emporia setup pays back in 2–3 months. A $4,000 SPAN
+    panel takes over a year.
+</p> <h2>5. More batteries ($8,000+, think carefully)</h2> <p>
+Adding battery capacity seems like the obvious answer, but the economics rarely work for this
+    specific problem. A Tesla Powerwall 3 expansion unit (13.5 kWh, no inverter) costs
+    $8,000–11,500 installed — about $600–850 per kWh. To capture 50 kWh of daily excess, you would
+    need four expansion units, or $32,000–46,000.
+</p> <p>
+The question that actually matters: <strong>how much do you use at night?</strong> </p> <ul> <li> <strong>15–20 kWh/night:</strong> one expansion battery (13.5 kWh) makes sense. You capture
+      excess during the day, burn it at night, save $3–4/day. Payback: 6–7 years.
+</li> <li> <strong>Under 15 kWh/night:</strong> you will charge the battery and not drain it. It sits
+      underutilized while you keep curtailing solar the next morning. Skip it.
+</li> <li> <strong>30–40 kWh/night:</strong> 2–3 expansion batteries could work, but you are spending
+      $16,000–23,000. Payback: 5–7 years if you use every stored kWh.
+</li> </ul> <p>
+Batteries make sense when you use the stored energy. They do not make sense when you are just
+    hoarding excess to feel better about it. Check your actual nighttime usage before buying more
+    capacity — the <a href="/battery-size-calculator/">battery size calculator</a> can help you
+    figure out what you actually need.
+</p> <p>
+One thing that can tip the math: if your utility has a
+<a href="/guides/virtual-power-plant-vpp-guide/">VPP (virtual power plant) program</a> —
+    ConnectedSolutions in MA/RI/CT/NH, DSGS in California, PSEG Long Island in NY — you can earn
+    $200–$1,600/year by letting the utility dispatch your battery during peak grid events. That
+    income makes extra battery capacity much easier to justify.
+</p> <h2>How much can each strategy capture?</h2> <table class="data-table"> <thead> <tr> <th>Strategy</th> <th>Daily kWh captured</th> <th>Cost</th> <th>Payback</th> </tr> </thead> <tbody> <tr> <td>Load shifting (dryer, dishwasher, pool)</td> <td>5–10 kWh</td> <td>Free</td> <td>Immediate</td> </tr> <tr> <td>Thermal storage (water heater + pre-cool)</td> <td>15–25 kWh</td> <td>$0–250</td> <td>Immediate to weeks</td> </tr> <tr> <td>EV charging (Level 2, midday)</td> <td>42–66 kWh</td> <td>$500–800 (charger)</td> <td>Months</td> </tr> <tr> <td>Smart automation (Emporia/HA)</td> <td>Varies</td> <td>$150–400</td> <td>2–3 months</td> </tr> <tr> <td>Additional battery (1 × 13.5 kWh)</td> <td>13.5 kWh</td> <td>$8,000–11,500</td> <td>5–7 years</td> </tr> </tbody> </table> <p>
+Start with the free stuff. Load shifting and thermal storage alone can capture 20–35 kWh of
+    excess with zero investment. If you have an EV, scheduled midday charging is the single best
+    play — it can absorb nearly all of a 16kW system's daytime excess. More batteries should be
+    the last thing you look at, and only if your nighttime usage justifies them.
+</p> <div class="callout"> <b>Start this weekend</b>
+Set your pool pump timer to 11am–5pm. Run the dishwasher and dryer before you leave for work —
+    or at noon if you are home. Check your water heater: if the setpoint sits below 140°F and you
+    have a mixing valve, raise it so the tank stores more heat. All three cost nothing.
+</div> <p>
+Also keep in mind this is seasonal. A 16kW system that overproduces 50 kWh in July might barely
+    cover your usage in December. Track a full year before spending thousands — the "excess" may
+    turn out to be a summer problem that free strategies handle well enough. To compare solar-plus-
+    battery against solar alone, read our
+<a href="/guides/solar-battery-vs-solar-alone/">solar + battery vs solar alone guide</a>.
+</p> <div class="cta-card"> <div> <b>Model your solar-plus-battery economics</b> <p>Enter your electricity rates, battery cost, and the incentives you can actually claim. The calculator shows payback, annual savings, and lifetime ROI — including the value of self-consumption.</p> </div> <a class="cta-btn" href="/solar-battery-savings/">Open the calculator →</a> </div> <div class="sources"> <h2>Sources</h2> <ul> <li>EnergySage — <a href="https://www.energysage.com/blog/net-metering-3-0/" rel="noopener">NEM 3.0: What You Need to Know</a> (export compensation cut from ~30¢ to ~5–8¢/kWh)</li> <li>California Public Utilities Commission — <a href="https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/customer-generation/net-energy-metering-and-net-billing" rel="noopener">Net Energy Metering and Net Billing</a> (NBT tariff structure)</li> <li>RatedPower — <a href="https://ratedpower.com/glossary/curtailment/" rel="noopener">Solar Curtailment and Clipping</a> (curtailment vs clipping distinction)</li> <li>Direct Energy — <a href="https://www.directenergy.com/en/learn/home-energy-management/how-much-energy-dishwasher-use" rel="noopener">How Much Energy Does a Dishwasher Use?</a> (1.0–1.8 kWh per cycle)</li> <li>U.S. Department of Energy — <a href="https://www.energy.gov/energysaver/programmable-thermostats" rel="noopener">Programmable Thermostats</a> (thermostat setback savings)</li> <li>Lawrence Berkeley National Laboratory — <a href="https://gridintegration.lbl.gov/publications/demand-shifting-thermal-mass-large" rel="noopener">Demand Shifting with Thermal Mass</a> (pre-cooling field studies)</li> <li>Emporia — <a href="https://www.emporiaenergy.com/home-energy-management/excess-solar/" rel="noopener">Excess Solar Management</a> (Vue energy monitor + EV charger automation)</li> <li>SPAN — <a href="https://www.span.io/" rel="noopener">Smart Electrical Panels</a> (32-circuit monitoring and control)</li> <li>EV-America — <a href="https://ev-america.com/how-much-power-do-level-2-chargers-draw/" rel="noopener">How Much Power Do Level 2 Chargers Draw?</a> (7–11 kW Level 2 charging)</li> <li>A1 Solar Store — <a href="https://a1solarstore.com/blog/tesla-powerwall-cost-real-world-pricing-beyond-the-marketing.html" rel="noopener">Tesla Powerwall Cost in 2026</a> ($8,000–11,500 expansion unit pricing)</li> <li>Home Assistant Community — <a href="https://community.home-assistant.io/t/wth-is-there-no-easy-solar-excess-automation/469645" rel="noopener">Solar Excess Automation</a> (DIY automation templates and discussion)</li> </ul> <p>All figures checked December 2026. Appliance energy use varies by model and usage patterns.</p> </div> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What happens to excess solar power when my battery is full?","acceptedAnswer":{"@type":"Answer","text":"If your system cannot export, the energy is not generated in the first place: your inverter sees a full battery and no export path, so it throttles the panels down to match your home's load. This is called curtailment. If you can export, the surplus flows to the grid — but under NEM 3.0 that earns only 5–8¢/kWh instead of your full retail rate. Either way, the fix is the same: use the power where you make it — by shifting loads to midday, storing energy as heat, or charging an EV."}},{"@type":"Question","name":"How do I use excess solar when I am not home during the day?","acceptedAnswer":{"@type":"Answer","text":"Schedule heavy loads to run during peak solar hours (11am–5pm). Run the dishwasher and laundry before leaving for work. Set your pool pump timer to midday. Pre-cool the house with a smart thermostat so it is comfortable when you get home. If you have an EV, schedule charging for the midday window. Smart automation tools like Emporia Vue or Home Assistant can handle this automatically based on real-time solar production."}},{"@type":"Question","name":"Can I use my water heater as a battery for excess solar?","acceptedAnswer":{"@type":"Answer","text":"Yes — with realistic numbers. A 50-gallon tank stores about 2.4 kWh for every 20°F of temperature rise, so raising it from 120°F to 140°F adds roughly that much heat. The bigger win is the daily cycle: after morning showers draw the tank down, midday solar reheats it to setpoint and absorbs about 5–8 kWh across the day. Use a thermostatic mixing valve if you raise the setpoint above 120°F to avoid scalding. A heat pump water heater does the same job at around 500W, but slower."}},{"@type":"Question","name":"Should I add more batteries to capture excess solar?","acceptedAnswer":{"@type":"Answer","text":"Only if you use the stored energy at night. A Tesla Powerwall 3 expansion unit costs $8,000–$11,500 installed (13.5 kWh). If your nighttime usage is 15–20 kWh, one expansion battery makes sense. If you use less than 15 kWh at night, the battery will charge during the day and sit underutilized. Check your actual nighttime usage before buying more capacity — and check whether your state has a VPP program that can earn income from the battery."}},{"@type":"Question","name":"How much excess solar can EV charging absorb?","acceptedAnswer":{"@type":"Answer","text":"A Level 2 charger draws 7–11 kW. A 16kW solar system with 10kW of excess during peak hours can charge 42–66 kWh in a 6-hour midday window — roughly 150–250 miles of range per sunny day. This is one of the best matches for oversized solar, and chargers like the Emporia EV Charger with Vue monitor can automatically throttle to only use excess solar."}}]}</script> <div class="checklist-cta checklist-cta-guide"> <div> <b>Not sure where to start?</b> <p>The 24-step buying checklist walks you through the order — no signup.</p> </div> <a class="btn btn-strong" href="/checklist/" data-ev="checklist_cta_clicked" data-placement="guide_footer">Open the checklist →</a> </div> <section class="garrul-comments" aria-label="Comments" data-astro-cid-nuen6n26> <h2 data-astro-cid-nuen6n26>Comments</h2> <div id="garrul" data-slug="guides.excess-solar-what-to-do" data-api="https://garrul.tangz97.workers.dev" data-title="What to Do When You Have Excess Solar and Your Battery Is Full" data-url="https://homebatterymath.com/guides/excess-solar-what-to-do/" data-theme="light" data-astro-cid-nuen6n26></div> <script src="https://garrul.tangz97.workers.dev/embed.js" defer></script> </section> </article> </main> <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What to Do When You Have Excess Solar and Your Battery Is Full","description":"Battery full by noon while peak solar goes unused? Capture it with load shifting, thermal storage, EV charging — and when more batteries actually pay off.","datePublished":"2026-11-06","dateModified":"2026-11","publisher":{"@type":"Organization","name":"HomeBatteryMath","url":"https://homebatterymath.com"},"mainEntityOfPage":"https://homebatterymath.com/guides/excess-solar-what-to-do/"}</script> <footer class="site-footer" id="about"> <div class="wrap"> <div class="cols"> <div class="col"> <b><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> HomeBatteryMath</b> <div>Home battery math, made simple.</div> </div> <div class="col"> <b>Tools</b> <div><a href="/checklist/">Battery Buying Checklist</a></div> <div><a href="/battery-roi-calculator/">Battery ROI Calculator</a></div> <div><a href="/backup-power-comparison/">Backup Power Comparison</a></div> <div><a href="/battery-size-calculator/">Battery Size Calculator</a></div> <div><a href="/solar-battery-savings/">Solar + Battery Savings</a></div> <div><a href="/heat-pump-vs-furnace/">Heat Pump vs Furnace</a></div> <div><a href="/solar-financing-calculator/">Solar Financing Calculator</a></div> </div> <div class="col"> <b>Guides</b> <div><a href="/guides/">All guides →</a></div> <div><a href="/guides/home-battery-tax-credit-2026/">Battery Tax Credit 2026</a></div><div><a href="/guides/state-battery-incentives-2026/">State Battery Incentives 2026</a></div><div><a href="/guides/is-a-home-battery-worth-it/">Is a Home Battery Worth It?</a></div> </div> <div class="col"> <b>By state</b> <div><a href="/states/">All states →</a></div> <div><a href="/states/illinois/">Illinois</a></div><div><a href="/states/iowa/">Iowa</a></div><div><a href="/states/virginia/">Virginia</a></div><div><a href="/states/california/">California</a></div> </div> </div> <p class="disc">
+Disclaimer: HomeBatteryMath provides estimates for informational purposes only and does not constitute
+        financial, electrical, or installation advice. Figures are based on the assumptions published in each
+        tool's methodology and on typical product pricing — your actual results will vary. Verify all
+        incentives with your local authority before purchasing. &copy; 2026 HomeBatteryMath.
+</p> </div> </footer> <script>(function(){const localeDefaultCurrency = "USD";
+
+    // Currency selector: init from stored manual choice, else locale default (§12.3).
+    // Emits 'hbm:currency' so tool pages can re-render + convert inputs.
+    (function () {
+      var KEY = 'hbm_currency', OVERRIDE = 'hbm_currency_set';
+      var sel = document.getElementById('currencySel');
+      if (!sel) return;
+      var stored = null;
+      try { stored = localStorage.getItem(KEY); } catch (e) {}
+      var valid = Array.prototype.map.call(sel.options, function (o) { return o.value; });
+      var current = (stored && valid.indexOf(stored) >= 0) ? stored : localeDefaultCurrency;
+      sel.value = current;
+      sel.addEventListener('change', function () {
+        try { localStorage.setItem(KEY, sel.value); localStorage.setItem(OVERRIDE, '1'); } catch (e) {}
+        window.dispatchEvent(new CustomEvent('hbm:currency', { detail: { code: sel.value } }));
+      });
+    })();
+  })();</script><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.CXzpxbeV.js"></script> </body> </html>
