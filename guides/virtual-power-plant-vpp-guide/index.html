@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Virtual Power Plant: Should You Join a VPP With Your Home Battery? | HomeBatteryMath</title><meta name="description" content="A home battery in a VPP can earn $200–$1,600/year. Compare programs by state, understand dispatch frequency and backup risks, and learn how to set a minimum reserve."><link rel="canonical" href="https://homebatterymath.com/guides/virtual-power-plant-vpp-guide/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="HomeBatteryMath"><meta property="og:title" content="Virtual Power Plant: Should You Join a VPP With Your Home Battery? | HomeBatteryMath"><meta property="og:description" content="A home battery in a VPP can earn $200–$1,600/year. Compare programs by state, understand dispatch frequency and backup risks, and learn how to set a minimum reserve."><meta property="og:type" content="website"><meta property="og:url" content="https://homebatterymath.com/guides/virtual-power-plant-vpp-guide/"><meta name="twitter:card" content="summary"><link rel="alternate" hreflang="en" href="https://homebatterymath.com/guides/virtual-power-plant-vpp-guide/"><link rel="alternate" hreflang="x-default" href="https://homebatterymath.com/guides/virtual-power-plant-vpp-guide/"><script async src="https://www.googletagmanager.com/gtag/js?id=G-RTEY82DWZN"></script><script>(function(){const gaId = "G-RTEY82DWZN";
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // Checklist share links use ?s=; strip it before GA4's automatic page_view and
+      // stash it for the island to decode. page_location alone is not enough because
+      // gtag sends its first page_view with the document URL before applying options.
+      try {
+        var u = new URL(window.location.href);
+        if (u.searchParams.has('s')) {
+          window.__hbmShare = u.searchParams.get('s');
+          u.searchParams.delete('s');
+          window.history.replaceState({}, '', u.toString());
+        }
+      } catch (e) {}
+      gtag('config', gaId);
+    })();</script><style>.vpp-estimator[data-astro-cid-7koaq64r]{border:1px solid var(--border,#e2e8f0);background:var(--surface,#f8fafc);border-radius:12px;margin:1.5rem 0;padding:1.5rem}.vpp-inputs[data-astro-cid-7koaq64r]{flex-wrap:wrap;gap:1rem;margin-bottom:1rem;display:flex}.vpp-field[data-astro-cid-7koaq64r]{flex:1;min-width:140px}.vpp-field[data-astro-cid-7koaq64r] label[data-astro-cid-7koaq64r]{color:var(--text-muted,#64748b);margin-bottom:.25rem;font-size:.85rem;font-weight:600;display:block}.vpp-field[data-astro-cid-7koaq64r] select[data-astro-cid-7koaq64r],.vpp-field[data-astro-cid-7koaq64r] input[data-astro-cid-7koaq64r]{border:1px solid var(--border,#e2e8f0);border-radius:8px;width:100%;padding:.5rem .75rem;font-size:1rem}.vpp-result[data-astro-cid-7koaq64r]{padding-top:.5rem}.vpp-placeholder[data-astro-cid-7koaq64r]{color:var(--text-muted,#94a3b8);font-style:italic}.vpp-program-name[data-astro-cid-7koaq64r]{margin-bottom:.25rem;font-size:1.1rem;font-weight:700}.vpp-rate[data-astro-cid-7koaq64r]{color:var(--text-muted,#64748b);margin-bottom:.5rem;font-size:.9rem}.vpp-earnings[data-astro-cid-7koaq64r]{margin-bottom:.25rem;font-size:1.15rem}.vpp-note[data-astro-cid-7koaq64r]{color:var(--text-muted,#94a3b8);font-size:.8rem}.note[data-astro-cid-7koaq64r]{color:var(--text-muted,#64748b);margin-top:.5rem;font-size:.85rem}
+</style><link rel="stylesheet" href="/_astro/Base.axTh3k3I.css"><style>.garrul-comments[data-astro-cid-nuen6n26]{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.5rem}.garrul-comments[data-astro-cid-nuen6n26] h2[data-astro-cid-nuen6n26]{color:var(--ink);margin-bottom:1rem;font-size:1.25rem}.garrul-comments[data-astro-cid-nuen6n26] #garrul[data-astro-cid-nuen6n26]{--garrul-font:-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "Noto Sans SC", "Noto Sans JP", sans-serif;--garrul-fg:var(--ink);--garrul-muted:var(--muted);--garrul-border:var(--line);--garrul-radius:10px;--garrul-accent:var(--accent);--garrul-accent-hover:var(--accent-dark);--garrul-link:var(--accent-dark);--garrul-error:var(--red);--garrul-notice:var(--blue);--garrul-badge-bg:var(--accent-soft);--garrul-badge-fg:var(--accent-dark);--garrul-surface:#f8fafc;--garrul-hover:#f1f5f9;--garrul-skel:var(--line);--garrul-shadow:var(--shadow);--garrul-bg:transparent}
+</style></head> <body> <header class="site-header"> <div class="wrap nav"> <a class="logo" href="/" aria-label="HomeBatteryMath"><span class="bolt"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span><span class="logo-text">HomeBatteryMath</span></a> <nav class="links"> <a href="/checklist/" data-ev="checklist_cta_clicked" data-placement="nav">Checklist</a> <a href="/#tools">Tools</a> <a href="/guides/">Guides</a> <a href="/#about">About</a> </nav> <div class="right"> <select class="hdr-select" id="langSel" aria-label="Language"> <option value="en">English</option> <option value="zh" disabled>中文 (soon)</option><option value="de" disabled>Deutsch (soon)</option><option value="fr" disabled>Français (soon)</option><option value="es" disabled>Español (soon)</option><option value="ja" disabled>日本語 (soon)</option> </select> <select class="hdr-select" id="currencySel" aria-label="Currency"> <option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="CNY">¥ CNY</option><option value="JPY">¥ JPY</option><option value="GBP">£ GBP</option><option value="AUD">A$ AUD</option> </select> </div> </div> </header>  <main class="wrap"> <article class="article"> <span class="eyebrow"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> Guide · Updated November 2026</span> <h1>Should You Join a Virtual Power Plant? What Your Battery Can Earn — and What You Give Up</h1> <p class="sub">A home battery in a VPP can earn $200–$1,600/year. Compare programs by state, understand dispatch frequency and backup risks, and learn how to set a minimum reserve.</p> <div class="meta"> <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 8 min read</span> <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> Updated November 2026</span> <span><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Sources linked at the bottom</span> </div>  <p data-astro-cid-7koaq64r>
+A virtual power plant (VPP) lets your utility discharge your home battery during peak grid demand —
+    and pays you for it. The earnings can be real: <strong data-astro-cid-7koaq64r>$200 to $1,600 per year</strong> depending
+    on your utility. But there is no standard VPP, and the rules that determine whether it is worth it
+    vary dramatically from one program to the next.
+</p> <div class="callout" data-astro-cid-7koaq64r> <b data-astro-cid-7koaq64r>Bottom line</b>
+A VPP can cut your battery's payback period by years — but only if the program's dispatch rules
+    and backup reserve settings work for your situation. Before enrolling, pin down five things:
+    what you are paid for, how performance is measured, how often the battery is dispatched, whether
+    the money is upfront or ongoing, and how long you are committed.
+</div> <h2 data-astro-cid-7koaq64r>What a VPP actually is</h2> <p data-astro-cid-7koaq64r>
+A VPP is a network of home batteries (and sometimes solar, EVs, and smart thermostats) that a
+    utility or aggregator can coordinate during peak grid demand. For you, it means giving them
+    limited permission to control part of your battery's charging and discharging during scheduled
+    grid events — in exchange for payment.
+</p> <p data-astro-cid-7koaq64r>
+The important word is <em data-astro-cid-7koaq64r>limited</em>. How limited is the whole ballgame: how often they can
+    call events, how deep they can pull, how much backup you keep, and what happens to your battery
+<em data-astro-cid-7koaq64r>before</em> an event all change from one program to the next. As of 2026, over
+<strong data-astro-cid-7koaq64r>80 battery-based VPP programs</strong> operate across more than 30 US states, according
+    to the Clean Energy States Alliance tracking table.
+</p> <h2 data-astro-cid-7koaq64r>What you can earn</h2> <p data-astro-cid-7koaq64r>
+There is no national number worth quoting — the range is enormous. Here is what major programs
+    actually pay:
+</p> <table class="data-table" data-astro-cid-7koaq64r> <thead data-astro-cid-7koaq64r> <tr data-astro-cid-7koaq64r> <th data-astro-cid-7koaq64r>State</th> <th data-astro-cid-7koaq64r>Program</th> <th data-astro-cid-7koaq64r>Rate structure</th> <th data-astro-cid-7koaq64r>Est. annual earnings (5 kW battery)</th> </tr> </thead> <tbody data-astro-cid-7koaq64r> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>MA</td> <td data-astro-cid-7koaq64r>ConnectedSolutions (Eversource + National Grid)</td> <td data-astro-cid-7koaq64r>$275/kW summer + $50/kW winter</td> <td class="best" data-astro-cid-7koaq64r>$1,375–$1,625</td> </tr> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>RI</td> <td data-astro-cid-7koaq64r>ConnectedSolutions (RIE)</td> <td data-astro-cid-7koaq64r>$225/kW summer</td> <td class="best" data-astro-cid-7koaq64r>~$1,125</td> </tr> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>CT / NH</td> <td data-astro-cid-7koaq64r>ConnectedSolutions</td> <td data-astro-cid-7koaq64r>$225/kW summer</td> <td class="best" data-astro-cid-7koaq64r>~$1,125</td> </tr> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>CA</td> <td data-astro-cid-7koaq64r>Tesla DSGS / PG&amp;E ELRP</td> <td data-astro-cid-7koaq64r>$64.55/kW season + $2/kWh per event</td> <td data-astro-cid-7koaq64r>~$284–$450</td> </tr> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>NY</td> <td data-astro-cid-7koaq64r>PSEG LI Battery Storage Rewards</td> <td data-astro-cid-7koaq64r>$5/kW reservation + $0.25/kWh performance</td> <td data-astro-cid-7koaq64r>~$40–$80</td> </tr> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>AZ</td> <td data-astro-cid-7koaq64r>TEP Energy Storage Rewards</td> <td data-astro-cid-7koaq64r>$120/kW per season</td> <td data-astro-cid-7koaq64r>~$600–$720</td> </tr> <tr data-astro-cid-7koaq64r> <td data-astro-cid-7koaq64r>VT</td> <td data-astro-cid-7koaq64r>Green Mountain Power</td> <td data-astro-cid-7koaq64r>Upfront discounted battery</td> <td data-astro-cid-7koaq64r>N/A (upfront)</td> </tr> </tbody> </table> <p class="note" data-astro-cid-7koaq64r>
+Rates checked December 2026. VPP programs change frequently — confirm current rates with your
+    utility before enrolling.
+</p> <h3 data-astro-cid-7koaq64r>VPP payback impact</h3> <p data-astro-cid-7koaq64r>
+Without VPP revenue, a $12,500 battery saving $400–$800/year on energy bills has a 15–20+ year
+    payback. With ConnectedSolutions at $275/kW, a 5 kW battery earns roughly $1,375/year in demand
+    response on top of energy savings — cutting payback to 6–7 years by installer estimates. That
+    is a significant difference, but note the source: this comparison comes from installer
+    marketing materials and assumes optimal conditions. Your actual payback depends on your rates,
+    battery size, and event participation.
+</p> <h2 data-astro-cid-7koaq64r>What you give up</h2> <h3 data-astro-cid-7koaq64r>Backup power risk</h3> <p data-astro-cid-7koaq64r>
+The main tradeoff: during a dispatch event, the utility uses your stored energy. If the grid goes
+    out that same evening, you could start from empty. Most programs allow you to set a
+<strong data-astro-cid-7koaq64r>minimum reserve</strong> — a percentage of the battery the VPP cannot drain below. Tesla
+    Powerwall calls this <em data-astro-cid-7koaq64r>Backup Reserve</em>. Set it high enough (30–50%) that you always have
+    backup capacity after an event.
+</p> <h3 data-astro-cid-7koaq64r>Dispatch frequency</h3> <p data-astro-cid-7koaq64r>
+One program may call events a handful of times per year; another dispatches 10–15 times per
+    summer; a few may dispatch several times per week during peak season. The frequency is a key
+    question to ask about your specific program — it affects both your backup availability and your
+    battery's wear.
+</p> <h3 data-astro-cid-7koaq64r>Battery wear</h3> <p data-astro-cid-7koaq64r>
+Every extra charge and discharge cycle adds throughput, so a VPP does add some wear. There is no
+    reliable national percentage for how much battery life a VPP "uses," but most battery warranties
+    cover at least 10 years of typical use, and VPP programs are designed to stay within warranty
+    limits. Ask your provider whether VPP participation affects your warranty coverage.
+</p> <h2 data-astro-cid-7koaq64r>Should you join? Five questions to ask</h2> <p data-astro-cid-7koaq64r>
+The useful question is not "are VPPs worth it?" but "are <em data-astro-cid-7koaq64r>this program's rules</em> worth what
+    it pays me for <em data-astro-cid-7koaq64r>this battery</em>?" Ask these five questions before enrolling:
+</p> <ol data-astro-cid-7koaq64r> <li data-astro-cid-7koaq64r><strong data-astro-cid-7koaq64r>What am I paid for?</strong> Capacity (being available), performance (energy delivered), or both?</li> <li data-astro-cid-7koaq64r><strong data-astro-cid-7koaq64r>How is performance measured?</strong> Per kW averaged over the season, per kWh delivered, or per event?</li> <li data-astro-cid-7koaq64r><strong data-astro-cid-7koaq64r>How often is the battery dispatched?</strong> A few times per year, or several times per week in summer?</li> <li data-astro-cid-7koaq64r><strong data-astro-cid-7koaq64r>Is the money upfront or ongoing?</strong> A rebate on the battery, or annual payments?</li> <li data-astro-cid-7koaq64r><strong data-astro-cid-7koaq64r>How long am I committed?</strong> Can I leave anytime, or am I locked in for years?</li> </ol> <p data-astro-cid-7koaq64r>
+Then ask the backup question: <strong data-astro-cid-7koaq64r>can I set a minimum reserve, and does the program respect
+    it during events?</strong> If not, and backup power is your priority, think carefully before
+    enrolling.
+</p> <h2 data-astro-cid-7koaq64r>VPP earnings estimator</h2> <p data-astro-cid-7koaq64r>
+Pick your state and battery size to see an estimated annual earnings range. These are rough
+    estimates based on published 2026 program rates — your actual earnings depend on event frequency
+    and your battery's performance during dispatch.
+</p> <div class="vpp-estimator" data-astro-cid-7koaq64r> <div class="vpp-inputs" data-astro-cid-7koaq64r> <div class="vpp-field" data-astro-cid-7koaq64r> <label for="vppState" data-astro-cid-7koaq64r>Your state</label> <select id="vppState" class="form" data-astro-cid-7koaq64r> <option value="" data-astro-cid-7koaq64r>— Select —</option> <option value="MA" data-astro-cid-7koaq64r>Massachusetts</option> <option value="RI" data-astro-cid-7koaq64r>Rhode Island</option> <option value="CT" data-astro-cid-7koaq64r>Connecticut</option> <option value="NH" data-astro-cid-7koaq64r>New Hampshire</option> <option value="CA" data-astro-cid-7koaq64r>California</option> <option value="NY" data-astro-cid-7koaq64r>New York (PSEG Long Island)</option> <option value="AZ" data-astro-cid-7koaq64r>Arizona</option> <option value="VT" data-astro-cid-7koaq64r>Vermont</option> </select> </div> <div class="vpp-field" data-astro-cid-7koaq64r> <label for="vppKw" data-astro-cid-7koaq64r>Battery power (kW)</label> <input type="number" id="vppKw" value="5" min="1" max="20" step="0.5" data-astro-cid-7koaq64r> </div> <div class="vpp-field" data-astro-cid-7koaq64r> <label for="vppKwh" data-astro-cid-7koaq64r>Battery capacity (kWh)</label> <input type="number" id="vppKwh" value="13.5" min="1" max="50" step="0.5" data-astro-cid-7koaq64r> </div> </div> <div id="vppResult" class="vpp-result" data-astro-cid-7koaq64r> <p class="vpp-placeholder" data-astro-cid-7koaq64r>Select your state to see estimated earnings.</p> </div> </div> <p class="note" data-astro-cid-7koaq64r>
+The estimator uses published 2026 program rates. PSEG Long Island estimates assume approximately
+    6 dispatch events per year with 10 kWh delivered per event. Actual earnings vary.
+</p> <h2 data-astro-cid-7koaq64r>Real-world examples</h2> <h3 data-astro-cid-7koaq64r>Massachusetts: $1,375/year</h3> <p data-astro-cid-7koaq64r>
+A 5 kW battery enrolled in ConnectedSolutions with Eversource or National Grid earns $275/kW
+    during summer peak events plus $50/kW in winter — roughly <strong data-astro-cid-7koaq64r>$1,375 per year</strong>.
+    That is on top of the $400–$600 in annual energy bill savings the same battery provides. The
+    program runs 10–15 events per summer, typically on the hottest afternoons.
+</p> <h3 data-astro-cid-7koaq64r>California: $284–$450/year</h3> <p data-astro-cid-7koaq64r>
+A single Tesla Powerwall enrolled in the DSGS program earned about <strong data-astro-cid-7koaq64r>$284 in 2026</strong>,
+    based on Tesla's published rate of $64.55/kW for the season. The PG&amp;E ELRP program adds
+    $2/kWh per event (up to $16 per Powerwall per event), bringing the total to $100–$450 per year
+    depending on the number of events called.
+</p> <h3 data-astro-cid-7koaq64r>PSEG Long Island: $40–$80/year</h3> <p data-astro-cid-7koaq64r>
+PSEG LI's Battery Storage Rewards pays a reservation rate ($5/kW CSRP or $3/kW DLFP) plus a
+    performance rate ($0.25/kWh). With roughly 6 events per year and 10 kWh delivered per event, a
+    5 kW / 13.5 kWh battery earns about <strong data-astro-cid-7koaq64r>$40–$80 per year</strong> — much less than MA or
+    CA, but with fewer dispatch events and less backup disruption.
+</p> <h2 data-astro-cid-7koaq64r>How to protect your backup</h2> <p data-astro-cid-7koaq64r>
+If backup power is your priority and you still want VPP income, here is how to manage the risk:
+</p> <ul data-astro-cid-7koaq64r> <li data-astro-cid-7koaq64r> <strong data-astro-cid-7koaq64r>Set a minimum reserve.</strong> On Tesla Powerwall, this is called Backup Reserve —
+      set it to 30–50% so the VPP cannot drain below that threshold. Ask your program whether it
+      respects your reserve setting during events.
+</li> <li data-astro-cid-7koaq64r> <strong data-astro-cid-7koaq64r>Check event timing.</strong> Most events happen on hot summer afternoons. If your grid
+      outages tend to happen in the evening or overnight, the timing may work in your favor — the
+      battery recharges from solar before the outage risk window.
+</li> <li data-astro-cid-7koaq64r> <strong data-astro-cid-7koaq64r>Ask about recharge time.</strong> After an event, how long does it take your battery
+      to recharge? If it is hours and your outage risk is high that evening, you may want a higher
+      reserve.
+</li> <li data-astro-cid-7koaq64r> <strong data-astro-cid-7koaq64r>Read the exit terms.</strong> Can you leave the program if it is not working for you,
+      or are you locked in? Some programs let you opt out of individual events.
+</li> </ul> <div class="cta-card"> <div> <b>Run the numbers for your home</b> <p>Free, no signup. Uses your real rates, incentives and usage — and shows the assumptions.</p> </div> <a class="cta-btn" href="/battery-roi-calculator">Open the calculator →</a> </div> <div class="sources" data-astro-cid-7koaq64r> <h2 data-astro-cid-7koaq64r>Sources</h2> <ul data-astro-cid-7koaq64r> <li data-astro-cid-7koaq64r>Clean Energy States Alliance — <a href="https://www.cesa.org/projects/vpp/summary-table/" rel="noopener" data-astro-cid-7koaq64r>Virtual Power Plant Programs Summary Table</a> (updated August 2026, 82 programs across 30+ states)</li> <li data-astro-cid-7koaq64r>NuWatt Energy — <a href="https://nuwattenergy.com/en/blog/virtual-power-plants-battery-revenue-2026" rel="noopener" data-astro-cid-7koaq64r>Virtual Power Plants: Get Paid for Battery Storage</a> (ConnectedSolutions rates, payback analysis)</li> <li data-astro-cid-7koaq64r>Enphase — <a href="https://enphase.com/installers/grid-services/connectedsolutions" rel="noopener" data-astro-cid-7koaq64r>ConnectedSolutions Battery Demand Response Program</a> (MA/RI/CT/NH rates)</li> <li data-astro-cid-7koaq64r>Tesla — <a href="https://www.tesla.com/support/energy/virtual-power-plant/dsgs" rel="noopener" data-astro-cid-7koaq64r>Tesla VPP with DSGS</a> (California DSGS rate $64.55/kW)</li> <li data-astro-cid-7koaq64r>Tesla — <a href="https://www.tesla.com/support/energy/virtual-power-plant/pge" rel="noopener" data-astro-cid-7koaq64r>Tesla VPP with PG&amp;E ELRP</a> ($2/kWh per event, up to $16/Powerwall)</li> <li data-astro-cid-7koaq64r>Fortress Power — <a href="https://www.fortresspower.com/energybroker/battery-storage-rewards-program-pseg-long-island/" rel="noopener" data-astro-cid-7koaq64r>PSEG Long Island Battery Storage Rewards Program</a> ($5/kW CSRP, $3/kW DLFP, $0.25/kWh)</li> <li data-astro-cid-7koaq64r>IntegrateSun — <a href="https://www.integratesun.com/post/is-a-virtual-power-plant-worth-it" rel="noopener" data-astro-cid-7koaq64r>Is a Virtual Power Plant Worth It?</a> (dispatch frequency, five-question framework)</li> <li data-astro-cid-7koaq64r>Tesla — <a href="https://www.tesla.com/support/energy/powerwall/mobile-app/backup-reserve" rel="noopener" data-astro-cid-7koaq64r>Backup Reserve</a> (minimum reserve setting)</li> </ul> <p data-astro-cid-7koaq64r>All rates checked December 2026. VPP programs change frequently — verify with your utility before enrolling.</p> </div> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much can a home battery earn in a VPP?","acceptedAnswer":{"@type":"Answer","text":"It ranges from about $200/year to $1,600/year depending on your utility and program. Massachusetts ConnectedSolutions pays $275/kW per summer — about $1,375/year for a 5 kW battery. California DSGS pays roughly $284/year per Powerwall. PSEG Long Island pays a combination of reservation and performance rates that works out to roughly $40–$80/year for a typical battery. The range is wide because each program structures payments differently."}},{"@type":"Question","name":"Does a VPP drain my battery and leave me without backup?","acceptedAnswer":{"@type":"Answer","text":"It can. During a dispatch event, the utility uses your stored energy. If the grid goes out that same evening, you could start from empty. Most programs let you set a minimum reserve — Tesla Powerwall calls it Backup Reserve — so the VPP cannot drain below a percentage you choose. Ask whether your program allows this before enrolling."}},{"@type":"Question","name":"How often does a VPP dispatch my battery?","acceptedAnswer":{"@type":"Answer","text":"It varies enormously. Some programs call events as few as a handful of times per year (PSEG Long Island). Others dispatch 10–15 times per summer (ConnectedSolutions). A few may dispatch up to several times per week during peak season. The frequency is a key question to ask about your specific program."}},{"@type":"Question","name":"Does VPP participation wear out my battery faster?","acceptedAnswer":{"@type":"Answer","text":"It adds some wear — every extra charge and discharge cycle adds throughput. There is no reliable national percentage for how much battery life a VPP \"uses,\" but most battery warranties cover at least 10 years of typical use, and VPP programs are designed to stay within warranty limits. Ask your provider whether VPP participation affects your warranty."}},{"@type":"Question","name":"Should I join a VPP if backup power is my main priority?","acceptedAnswer":{"@type":"Answer","text":"Only if you can set a minimum reserve. If you cannot, or if the program can override your reserve during events, a VPP may conflict with your backup goal. Set the reserve high enough (30–50%) that you always have backup capacity after an event, and confirm the program respects that threshold."}}]}</script> <div class="checklist-cta checklist-cta-guide"> <div> <b>Not sure where to start?</b> <p>The 24-step buying checklist walks you through the order — no signup.</p> </div> <a class="btn btn-strong" href="/checklist/" data-ev="checklist_cta_clicked" data-placement="guide_footer">Open the checklist →</a> </div> <section class="garrul-comments" aria-label="Comments" data-astro-cid-nuen6n26> <h2 data-astro-cid-nuen6n26>Comments</h2> <div id="garrul" data-slug="guides.virtual-power-plant-vpp-guide" data-api="https://garrul.tangz97.workers.dev" data-title="Should You Join a Virtual Power Plant? What Your Battery Can Earn — and What You Give Up" data-url="https://homebatterymath.com/guides/virtual-power-plant-vpp-guide/" data-theme="light" data-astro-cid-nuen6n26></div> <script src="https://garrul.tangz97.workers.dev/embed.js" defer></script> </section> </article> </main> <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Should You Join a Virtual Power Plant? What Your Battery Can Earn — and What You Give Up","description":"A home battery in a VPP can earn $200–$1,600/year. Compare programs by state, understand dispatch frequency and backup risks, and learn how to set a minimum reserve.","datePublished":"2026-11-06","dateModified":"2026-11","publisher":{"@type":"Organization","name":"HomeBatteryMath","url":"https://homebatterymath.com"},"mainEntityOfPage":"https://homebatterymath.com/guides/virtual-power-plant-vpp-guide/"}</script> <footer class="site-footer" id="about"> <div class="wrap"> <div class="cols"> <div class="col"> <b><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg> HomeBatteryMath</b> <div>Home battery math, made simple.</div> </div> <div class="col"> <b>Tools</b> <div><a href="/checklist/">Battery Buying Checklist</a></div> <div><a href="/battery-roi-calculator/">Battery ROI Calculator</a></div> <div><a href="/backup-power-comparison/">Backup Power Comparison</a></div> <div><a href="/battery-size-calculator/">Battery Size Calculator</a></div> <div><a href="/solar-battery-savings/">Solar + Battery Savings</a></div> <div><a href="/heat-pump-vs-furnace/">Heat Pump vs Furnace</a></div> <div><a href="/solar-financing-calculator/">Solar Financing Calculator</a></div> </div> <div class="col"> <b>Guides</b> <div><a href="/guides/">All guides →</a></div> <div><a href="/guides/home-battery-tax-credit-2026/">Battery Tax Credit 2026</a></div><div><a href="/guides/state-battery-incentives-2026/">State Battery Incentives 2026</a></div><div><a href="/guides/is-a-home-battery-worth-it/">Is a Home Battery Worth It?</a></div> </div> <div class="col"> <b>By state</b> <div><a href="/states/">All states →</a></div> <div><a href="/states/illinois/">Illinois</a></div><div><a href="/states/iowa/">Iowa</a></div><div><a href="/states/virginia/">Virginia</a></div><div><a href="/states/california/">California</a></div> </div> </div> <p class="disc">
+Disclaimer: HomeBatteryMath provides estimates for informational purposes only and does not constitute
+        financial, electrical, or installation advice. Figures are based on the assumptions published in each
+        tool's methodology and on typical product pricing — your actual results will vary. Verify all
+        incentives with your local authority before purchasing. &copy; 2026 HomeBatteryMath.
+</p> </div> </footer> <script>(function(){const localeDefaultCurrency = "USD";
+
+    // Currency selector: init from stored manual choice, else locale default (§12.3).
+    // Emits 'hbm:currency' so tool pages can re-render + convert inputs.
+    (function () {
+      var KEY = 'hbm_currency', OVERRIDE = 'hbm_currency_set';
+      var sel = document.getElementById('currencySel');
+      if (!sel) return;
+      var stored = null;
+      try { stored = localStorage.getItem(KEY); } catch (e) {}
+      var valid = Array.prototype.map.call(sel.options, function (o) { return o.value; });
+      var current = (stored && valid.indexOf(stored) >= 0) ? stored : localeDefaultCurrency;
+      sel.value = current;
+      sel.addEventListener('change', function () {
+        try { localStorage.setItem(KEY, sel.value); localStorage.setItem(OVERRIDE, '1'); } catch (e) {}
+        window.dispatchEvent(new CustomEvent('hbm:currency', { detail: { code: sel.value } }));
+      });
+    })();
+  })();</script><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.CXzpxbeV.js"></script> </body> </html> <script>
+  (function () {
+    const rates = {
+      MA: { program: 'ConnectedSolutions (Eversource + National Grid)', rate: '$275/kW summer + $50/kW winter', perKw: 325, perKwh: 0, estLow: 1375, estHigh: 1625, note: '10–15 summer events' },
+      RI: { program: 'ConnectedSolutions (RIE)', rate: '$225/kW summer', perKw: 225, perKwh: 0, estLow: 1125, estHigh: 1125, note: 'summer events' },
+      CT: { program: 'ConnectedSolutions', rate: '$225/kW summer', perKw: 225, perKwh: 0, estLow: 1125, estHigh: 1125, note: 'summer events' },
+      NH: { program: 'ConnectedSolutions', rate: '$225/kW summer', perKw: 225, perKwh: 0, estLow: 1125, estHigh: 1125, note: 'summer events' },
+      CA: { program: 'Tesla DSGS / PG&E ELRP', rate: '$64.55/kW season + $2/kWh/event', perKw: 64.55, perKwh: 2, estLow: 284, estHigh: 450, note: '~10–30 events/yr' },
+      NY: { program: 'PSEG LI Battery Storage Rewards', rate: '$5/kW + $3/kW reservation + $0.25/kWh performance', perKw: 8, perKwh: 0.25, estLow: 40, estHigh: 80, note: '~6 events/yr' },
+      AZ: { program: 'TEP Energy Storage Rewards', rate: '$120/kW per season', perKw: 120, perKwh: 0, estLow: 600, estHigh: 720, note: 'summer events' },
+      VT: { program: 'Green Mountain Power', rate: 'Upfront discounted battery', perKw: 0, perKwh: 0, estLow: 0, estHigh: 0, note: 'upfront incentive, not ongoing' },
+    };
+
+    const stateEl = document.getElementById('vppState');
+    const kwEl = document.getElementById('vppKw');
+    const kwhEl = document.getElementById('vppKwh');
+    const resultEl = document.getElementById('vppResult');
+
+    function money(n) {
+      return '$' + Math.round(n).toLocaleString('en-US');
+    }
+
+    function estimate() {
+      const state = stateEl.value;
+      if (!state || !rates[state]) {
+        resultEl.innerHTML = '<p class="vpp-placeholder">Select your state to see estimated earnings.</p>';
+        return;
+      }
+      const r = rates[state];
+      const kw = parseFloat(kwEl.value) || 5;
+      const kwh = parseFloat(kwhEl.value) || 13.5;
+
+      let estLow, estHigh;
+      if (r.perKw > 0 && r.perKwh === 0) {
+        // per-kW program: scale by battery kW relative to 5 kW baseline
+        const scale = kw / 5;
+        estLow = r.estLow * scale;
+        estHigh = r.estHigh * scale;
+      } else if (r.perKwh > 0) {
+        // PSEG LI type: reservation + performance
+        const reservation = r.perKw * kw;
+        const eventsPerYear = 6;
+        const kwhPerEvent = Math.min(kwh * 0.8, 10);
+        const performance = eventsPerYear * kwhPerEvent * r.perKwh;
+        estLow = reservation + performance * 0.7;
+        estHigh = reservation + performance * 1.3;
+      } else {
+        estLow = r.estLow;
+        estHigh = r.estHigh;
+      }
+
+      if (r.estLow === 0 && r.estHigh === 0) {
+        resultEl.innerHTML =
+          '<p class="vpp-program-name">' + r.program + '</p>' +
+          '<p class="vpp-rate">' + r.rate + '</p>' +
+          '<p class="vpp-earnings">This program offers an <strong>upfront incentive</strong> (a discounted battery), not ongoing annual payments. Contact the utility for current terms.</p>' +
+          '<p class="vpp-note">' + r.note + '</p>';
+      } else {
+        resultEl.innerHTML =
+          '<p class="vpp-program-name">' + r.program + '</p>' +
+          '<p class="vpp-rate">Rate: ' + r.rate + '</p>' +
+          '<p class="vpp-earnings">Estimated annual earnings: <strong>' + money(estLow) + '–' + money(estHigh) + '</strong></p>' +
+          '<p class="vpp-note">' + r.note + ' · based on ' + kw + ' kW / ' + kwh + ' kWh battery</p>';
+      }
+    }
+
+    stateEl.addEventListener('change', estimate);
+    kwEl.addEventListener('input', estimate);
+    kwhEl.addEventListener('input', estimate);
+  })();
+</script>
